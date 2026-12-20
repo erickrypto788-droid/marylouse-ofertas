@@ -1,6 +1,6 @@
 # Plano Diário de Divulgação Orgânica — MaryLouse Ofertas
 
-Gerado em: 20/12/2026 06:34
+Gerado em: 20/12/2026 13:31
 
 ## Categorias prioritárias
 

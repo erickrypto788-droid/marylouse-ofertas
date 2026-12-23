@@ -1,6 +1,6 @@
 # Pinterest Pack do Dia — MaryLouse Ofertas
 
-Gerado em: 23/12/2026 14:03
+Gerado em: 23/12/2026 15:30
 
 ## Como usar
 
@@ -14,63 +14,7 @@ Recomendação inicial: publicar de 3 a 5 pins por dia.
 
 ---
 
-## Pin 1 — Mãe e Bebê
-
-**Tipo:** categoria
-
-**Board sugerido:** Ofertas para Bebê
-
-**Imagem para upload no Pinterest:**
-
-https://marylouse-ofertas.vercel.app/growth/pinterest/mae-bebe.png
-
-**Título:**
-
-🍼 Ofertas de Mãe e Bebê atualizadas hoje
-
-**Descrição:**
-
-Veja ofertas de Mãe e Bebê selecionadas pela MaryLouse Ofertas. Destaque de hoje: CALÇA Sumikko fralda Ajustável total max P/M/G/XG/XXG/XXXG/4XG/5XG 50…. Preço e disponibilidade podem mudar. Podemos receber comissão por compras feitas pelos links.
-
-**Link de destino do Pin:**
-
-https://marylouse-ofertas.vercel.app/ofertas-mae-bebe.html?utm_source=pinterest&utm_medium=organic&utm_campaign=pin_mae-bebe
-
-**Por que postar:**
-
-Categoria com 12 oferta(s) e boa intenção de compra.
-
----
-
-## Pin 2 — Casa e Cozinha
-
-**Tipo:** categoria
-
-**Board sugerido:** Achadinhos de Casa
-
-**Imagem para upload no Pinterest:**
-
-https://marylouse-ofertas.vercel.app/growth/pinterest/casa-cozinha.png
-
-**Título:**
-
-🍳 Ofertas de Casa e Cozinha atualizadas hoje
-
-**Descrição:**
-
-Veja ofertas de Casa e Cozinha selecionadas pela MaryLouse Ofertas. Destaque de hoje: Kit 10 Colheres Coração Fofa para Cozinha Mesa Posta Douradas Café So…. Preço e disponibilidade podem mudar. Podemos receber comissão por compras feitas pelos links.
-
-**Link de destino do Pin:**
-
-https://marylouse-ofertas.vercel.app/ofertas-casa-cozinha.html?utm_source=pinterest&utm_medium=organic&utm_campaign=pin_casa-cozinha
-
-**Por que postar:**
-
-Categoria com 5 oferta(s) e boa intenção de compra.
-
----
-
-## Pin 3 — Beleza
+## Pin 1 — Beleza
 
 **Tipo:** categoria
 
@@ -86,7 +30,7 @@ https://marylouse-ofertas.vercel.app/growth/pinterest/beleza.png
 
 **Descrição:**
 
-Veja ofertas de Beleza selecionadas pela MaryLouse Ofertas. Destaque de hoje: Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler…. Preço e disponibilidade podem mudar. Podemos receber comissão por compras feitas pelos links.
+Veja ofertas de Beleza selecionadas pela MaryLouse Ofertas. Destaque de hoje: Modelador De Cachos E Chapinha 2 Em 1 Mini Alisador Profissional Bivolt. Preço e disponibilidade podem mudar. Podemos receber comissão por compras feitas pelos links.
 
 **Link de destino do Pin:**
 
@@ -94,59 +38,31 @@ https://marylouse-ofertas.vercel.app/ofertas-beleza.html?utm_source=pinterest&ut
 
 **Por que postar:**
 
-Categoria com 8 oferta(s) e boa intenção de compra.
+Categoria com 5 oferta(s) e boa intenção de compra.
 
 ---
 
-## Pin 4 — Celulares
-
-**Tipo:** categoria
-
-**Board sugerido:** Celulares e Tecnologia
-
-**Imagem para upload no Pinterest:**
-
-https://marylouse-ofertas.vercel.app/growth/pinterest/celulares.png
-
-**Título:**
-
-📱 Ofertas de Celulares atualizadas hoje
-
-**Descrição:**
-
-Veja ofertas de Celulares selecionadas pela MaryLouse Ofertas. Destaque de hoje: Fones Xiaomi Redmi Airdots. Preço e disponibilidade podem mudar. Podemos receber comissão por compras feitas pelos links.
-
-**Link de destino do Pin:**
-
-https://marylouse-ofertas.vercel.app/ofertas-celulares.html?utm_source=pinterest&utm_medium=organic&utm_campaign=pin_celulares
-
-**Por que postar:**
-
-Categoria com 9 oferta(s) e boa intenção de compra.
-
----
-
-## Pin 5 — Celulares
+## Pin 2 — Beleza
 
 **Tipo:** produto_direto
 
-**Board sugerido:** Celulares e Tecnologia
+**Board sugerido:** Beleza e Cuidados
 
 **Imagem para upload no Pinterest:**
 
-https://marylouse-ofertas.vercel.app/growth/pinterest/celulares.png
+https://marylouse-ofertas.vercel.app/growth/pinterest/beleza.png
 
 **Título:**
 
-61% OFF: Fones Xiaomi Redmi Airdots
+78% OFF: Modelador De Cachos E Chapinha 2 Em 1 Mini Alisador Profissional Bivo…
 
 **Descrição:**
 
-Oferta destaque em Celulares encontrada pela MaryLouse Ofertas. Preço: R$ 19,97. Loja: Shopee. Preço e disponibilidade podem mudar. Podemos receber comissão por compras feitas pelos links.
+Oferta destaque em Beleza encontrada pela MaryLouse Ofertas. Preço: R$ 25,88. Loja: Shopee. Preço e disponibilidade podem mudar. Podemos receber comissão por compras feitas pelos links.
 
 **Link de destino do Pin:**
 
-https://s.shopee.com.br/5VW4RyJabB
+https://s.shopee.com.br/8AYf0xgC4g
 
 **Por que postar:**
 
